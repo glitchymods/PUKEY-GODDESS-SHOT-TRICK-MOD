@@ -70,9 +70,10 @@
 
 ## Download
 
-**`PukeyCheats-v1.4.zip`** (5.4 kB), available on the itch.io page:
+**`PukeyCheats-v1.4.zip`** (5.4 kB), available here:
 
-👉 [not-sfw.itch.io/pukey-goddess-shot-trick-mod](https://not-sfw.itch.io/pukey-goddess-shot-trick-mod)
+- 👉 **itch.io:** [notbuttershot.itch.io/pukey-goddess-shot-trick-mod](https://notbuttershot.itch.io/pukey-goddess-shot-trick-mod)
+- 👉 **Nexus Mods:** [nexusmods.com/drunkengoddessreflux/mods/38](https://www.nexusmods.com/drunkengoddessreflux/mods/38)
 
 Changelog / devlog: [Pukey Cheats v1.4 is out](https://not-sfw.itch.io/pukey-goddess-shot-trick-mod/devlog/1854947/-pukey-cheats-v14-is-out-)
 
@@ -86,6 +87,7 @@ Changelog / devlog: [Pukey Cheats v1.4 is out](https://not-sfw.itch.io/pukey-god
 | **Platform** | Windows |
 | **Genre** | Strategy |
 | **Price** | Free |
+| **Generative AI** | None used |
 
 ---
 
