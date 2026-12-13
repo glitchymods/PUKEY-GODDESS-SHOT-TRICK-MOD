@@ -85,9 +85,6 @@ Changelog / devlog: [Pukey Cheats v1.4 is out](https://not-sfw.itch.io/pukey-god
 |---|---|
 | **Status** | Released |
 | **Platform** | Windows |
-| **Genre** | Strategy |
-| **Price** | Free |
-| **Generative AI** | None used |
 
 ---
 
