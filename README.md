@@ -17,6 +17,14 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://img.itch.zone/aW1nLzMzNzYzMDgyLmdpZg==/original/uF7pzZ.gif" alt="Mod preview GIF">
+</p>
+
+<p align="center">
+  <img src="https://img.itch.zone/aW1nLzMzNzYyOTQ5LnBuZw==/original/bBbONN.png" alt="Mod menu screenshot">
+</p>
+
 ---
 
 ## ⚠️ Disclaimer
@@ -54,6 +62,42 @@
 
 ## Installation
 
+There are two ways to install: the **EXE installer** (easiest) or the **manual ZIP** method.
+
+### Option 1: EXE installer (recommended)
+
+1. Download **`PukeyCheatsInstaller.exe`** (8.9 MB) from [itch.io](https://notbuttershot.itch.io/pukey-goddess-shot-trick-mod).
+2. Run **`PukeyCheatsInstaller.exe`**. It installs everything for you.
+3. If it can't find the game folder, point it to the game manually (drag the game folder into the installer):
+
+   ![Manual game folder selection, step 1](https://img.itch.zone/aW1nLzMzNzU1MjQzLmdpZg==/original/fKUIeK.gif)
+
+   ![Manual game folder selection, step 2](https://img.itch.zone/aW1nLzMzNzU2MDUxLmdpZg==/original/Ic4WyB.gif)
+
+4. The installer makes the edits itself. Start the game and press **`F1`**.
+
+#### What the installer does
+
+1. Finds your game through your Steam install (or asks you to drag in the game folder).
+2. Checks that the game is closed.
+3. Downloads [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) (open-source modding tool) from its official GitHub releases page and verifies the download's checksum. If you already have UE4SS, it keeps your copy.
+4. Backs up your save folder to a timestamped copy before changing anything.
+5. Copies the mod's files into the game's `ue4ss/Mods/PukeyCheats` folder.
+
+#### Is the exe safe?
+
+`PukeyCheatsInstaller` is a small installer written in **Python** and packaged into an `.exe` with **PyInstaller**. Windows SmartScreen or your antivirus may warn about it because the file is **unsigned** and the mod uses a game-injection tool (UE4SS), not because it does anything hidden.
+
+If you scan it on VirusTotal, a few engines may flag it (usually generic names like "Trojan.Generic" or "Heur"). These are most likely **false positives**, because:
+
+- Some antivirus engines flag *all* PyInstaller programs, since malware authors also use it.
+- Unsigned files make scanners more cautious.
+- UE4SS injects into the game and often triggers generic "game hack" detections.
+
+A handful of detections out of 70+ engines is typical for tools like this. To double-check: open the file's **Behavior** tab on VirusTotal, then give the exe and that report to an AI assistant and ask it to check for anything malicious, noting that the exe was built with PyInstaller. Use your own judgment, and if you're not comfortable running the exe, use the manual ZIP method below.
+
+### Option 2: Manual install (ZIP)
+
 1. **Install UE4SS** (experimental build) into:
    ```
    PUKEY_GODDESS_SHOT_TRICK\Binaries\Win64
@@ -70,7 +114,10 @@
 
 ## Download
 
-**`PukeyCheats-v1.4.zip`** (5.4 kB), available here:
+- **`PukeyCheatsInstaller.exe`** (8.9 MB): automatic installer
+- **`PukeyCheats-v1.4.zip`** (5.4 kB): manual install
+
+Available here:
 
 - 👉 **itch.io:** [notbuttershot.itch.io/pukey-goddess-shot-trick-mod](https://notbuttershot.itch.io/pukey-goddess-shot-trick-mod)
 - 👉 **Nexus Mods:** [nexusmods.com/drunkengoddessreflux/mods/38](https://www.nexusmods.com/drunkengoddessreflux/mods/38)
@@ -85,6 +132,9 @@ Changelog / devlog: [Pukey Cheats v1.4 is out](https://not-sfw.itch.io/pukey-god
 |---|---|
 | **Status** | Released |
 | **Platform** | Windows |
+| **Genre** | Strategy |
+| **Price** | Free |
+| **Generative AI** | None used |
 
 ---
 
