@@ -9,9 +9,6 @@
 > Tired of losing your soul one shot at a time? This unofficial cheat menu for **PUKEY GODDESS SHOT TRICK** tilts the table in your favor.
 
 <p align="center">
-  <a href="https://img.itch.zone/aW1hZ2UvNTU4ODkyMi8zMzc1MDU3NC5wbmc=/original/7rbXUG.png">
-    <img src="https://img.itch.zone/aW1hZ2UvNTU4ODkyMi8zMzc1MDU3NC5wbmc=/347x500/yMMIN4.png" alt="Screenshot 1" height="400">
-  </a>
   <a href="https://img.itch.zone/aW1hZ2UvNTU4ODkyMi8zMzc1MTQxMi5wbmc=/original/KUMisY.png">
     <img src="https://img.itch.zone/aW1hZ2UvNTU4ODkyMi8zMzc1MTQxMi5wbmc=/347x500/A07ezt.png" alt="Screenshot 2" height="400">
   </a>
@@ -19,10 +16,6 @@
 
 <p align="center">
   <img src="https://img.itch.zone/aW1nLzMzNzYzMDgyLmdpZg==/original/uF7pzZ.gif" alt="Mod preview GIF">
-</p>
-
-<p align="center">
-  <img src="https://img.itch.zone/aW1nLzMzNzYyOTQ5LnBuZw==/original/bBbONN.png" alt="Mod menu screenshot">
 </p>
 
 ---
