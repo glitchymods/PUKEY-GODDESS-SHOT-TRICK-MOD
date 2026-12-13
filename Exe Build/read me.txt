@@ -1,0 +1,1 @@
+HOW TO BUILD: just double click build_exe.bat
